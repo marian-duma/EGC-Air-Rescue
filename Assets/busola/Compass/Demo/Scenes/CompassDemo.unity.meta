@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a4fade9f1bd06a546922254aaa4a91ec
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 299607
+  packageName: CompassHUD
+  packageVersion: 1.1
+  assetPath: Assets/RiverExplorer/Compass/Demo/Scenes/CompassDemo.unity
+  uploadId: 704247
